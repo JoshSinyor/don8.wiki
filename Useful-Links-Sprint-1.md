@@ -1,4 +1,4 @@
-# Useful Resources from First Sprint:
+# Tech Stack Resources from First Sprint:
 
 ## MERN full-stack tutorial 
 
