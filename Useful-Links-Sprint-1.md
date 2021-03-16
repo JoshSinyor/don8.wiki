@@ -32,6 +32,8 @@
 
 [End-to-end testing mobile apps with Ionic/Cypress](https://www.cypress.io/blog/2020/07/08/end-to-end-testing-mobile-apps-with-ionic-and-cypress/)
 
+[Cypress Cheatsheat](https://cheatography.com/aiqbal/cheat-sheets/cypress-io/)
+
 ## React Native 
 
 [React Native](https://reactnative.dev/docs/getting-started)
