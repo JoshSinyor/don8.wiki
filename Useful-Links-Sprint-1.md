@@ -34,9 +34,15 @@
 
 [Cypress Cheatsheat](https://cheatography.com/aiqbal/cheat-sheets/cypress-io/)
 
+[Cypress plugin for eslint](https://github.com/cypress-io/eslint-plugin-cypress)
+
 ## React Native 
 
 [React Native](https://reactnative.dev/docs/getting-started)
+
+## Postman 
+
+[Postman Download](https://www.postman.com/downloads/)
 
 
 
